@@ -103,7 +103,7 @@
     return `<section class="proj-related">
       <div class="proj-related-header">
         <span>Otros proyectos</span>
-        <a href="../index-v2.html#projects">ver todos →</a>
+        <a href="../index.html#projects">ver todos →</a>
       </div>
       <div class="proj-related-grid">${cards}</div>
     </section>`;
@@ -212,7 +212,7 @@
             <span class="proj-eyebrow">Error</span>
             <h1 class="proj-title">Proyecto no encontrado</h1>
             <div class="proj-byline">
-              <a href="../index-v2.html" class="proj-byline-name">← Volver al inicio</a>
+              <a href="../index.html" class="proj-byline-name">← Volver al inicio</a>
             </div>
           </div>
         </section>`;

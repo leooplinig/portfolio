@@ -14,17 +14,23 @@
 
   <!-- Top nav (reused from homepage-v2) -->
   <header class="top-nav">
-    <a href="../index-v2.html" class="top-nav-brand">
-      <img src="../assets/logo/logo-hoh-grande.png" alt="HoH">
-      <span>High on Helium</span>
+    <a href="../index.html" class="top-nav-brand" aria-label="High on Helium — home">
+      <img src="../assets/logo/logo-hoh-grande.png" alt="High on Helium">
     </a>
     <nav class="top-nav-primary">
-      <a href="../index-v2.html#projects">proyectos</a>
-      <a href="../index-v2.html#statement">nosotros</a>
+      <a href="../index.html#projects">proyectos</a>
+      <a href="../index.html#statement">nosotros</a>
       <a href="mailto:highonhelium.audiovisual@gmail.com">contacto</a>
     </nav>
     <nav class="top-nav-utility">
-      <a href="https://www.instagram.com/highonhelium.av/" target="_blank" rel="noopener">instagram</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">instagram</button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="https://www.instagram.com/highonhelium.av/" target="_blank" rel="noopener" role="menuitem">high on helium</a>
+          <a href="https://www.instagram.com/guillexsanchez/" target="_blank" rel="noopener" role="menuitem">guillexsanchez</a>
+          <a href="https://www.instagram.com/soto.raw/" target="_blank" rel="noopener" role="menuitem">soto.raw</a>
+        </div>
+      </div>
       <a href="https://www.youtube.com/@highonhelium_av" target="_blank" rel="noopener">youtube</a>
       <a href="https://www.behance.net/highonheliumav" target="_blank" rel="noopener">behance</a>
     </nav>
@@ -37,7 +43,7 @@
   </main>
 
   <!-- Floating back link -->
-  <a href="../index-v2.html#projects" class="proj-back-link">
+  <a href="../index.html#projects" class="proj-back-link">
     <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
     Volver
   </a>
