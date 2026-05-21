@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>High on Helium</title>
+  <meta name="description" content="Proyecto producido por High on Helium.">
+  <link rel="icon" href="../assets/logo/logo-square.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/homepage-v2.css">
+  <link rel="stylesheet" href="../css/project-v3.css">
+</head>
+<body>
+
+  <!-- Top nav (reused from homepage-v2) -->
+  <header class="top-nav">
+    <a href="../index-v2.html" class="top-nav-brand">
+      <img src="../assets/logo/logo-hoh-grande.png" alt="HoH">
+      <span>High on Helium</span>
+    </a>
+    <nav class="top-nav-primary">
+      <a href="../index-v2.html#projects">proyectos</a>
+      <a href="../index-v2.html#statement">nosotros</a>
+      <a href="mailto:highonhelium.audiovisual@gmail.com">contacto</a>
+    </nav>
+    <nav class="top-nav-utility">
+      <a href="https://www.instagram.com/highonhelium.av/" target="_blank" rel="noopener">instagram</a>
+      <a href="https://www.youtube.com/@highonhelium_av" target="_blank" rel="noopener">youtube</a>
+      <a href="https://www.behance.net/highonheliumav" target="_blank" rel="noopener">behance</a>
+    </nav>
+  </header>
+
+  <main class="project-main">
+    <div id="project-root">
+      <div class="proj-loading">Cargando…</div>
+    </div>
+  </main>
+
+  <!-- Floating back link -->
+  <a href="../index-v2.html#projects" class="proj-back-link">
+    <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+    Volver
+  </a>
+
+  <!-- Footer (reused from homepage-v2 markup) -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <span class="footer-col-label">connect</span>
+        <a href="mailto:highonhelium.audiovisual@gmail.com">highonhelium.audiovisual@gmail.com</a>
+        <a href="https://www.instagram.com/highonhelium.av/" target="_blank" rel="noopener">instagram</a>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-label">platforms</span>
+        <a href="https://www.youtube.com/@highonhelium_av" target="_blank" rel="noopener">youtube</a>
+        <a href="https://www.behance.net/highonheliumav" target="_blank" rel="noopener">behance</a>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-label">base</span>
+        <span>Córdoba, Argentina</span>
+        <span>Buenos Aires, Argentina</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 High on Helium Audiovisual</span>
+      <span>Cada frame con propósito</span>
+    </div>
+  </footer>
+
+  <script>
+    // Top nav scroll behavior (inline so we don't need homepage-v2.js which has unrelated carousel logic)
+    (() => {
+      const nav = document.querySelector('.top-nav');
+      if (!nav) return;
+      const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>
+  <script src="../js/project-v3.js"></script>
+</body>
+</html>

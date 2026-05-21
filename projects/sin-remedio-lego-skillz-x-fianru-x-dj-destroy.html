@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sin Remedio — LEGO SKILLZ × FIANRU × DJ DESTROY | High on Helium</title>
+  <meta name="description" content="Sin Remedio de LEGO SKILLZ × FIANRU × DJ DESTROY. Videoclip producido por High on Helium. Filmación, edición y color grading en Buenos Aires.">
+  <link rel="icon" href="../assets/logo/logo-square.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/project-v2.css">
+  <style>
+
+    /* ─── SVG icons ─────────────────────────────────────────── */
+    .ig-i  { width: 11px; height: 11px; fill: currentColor; vertical-align: middle; }
+    .yt-i  { width: 14px; height: 10px; fill: currentColor; vertical-align: middle; }
+    #sprites { display: none; }
+
+    /* ─── Hero ───────────────────────────────────────────────── */
+    .proj-hero-content {
+      grid-template-columns: 1fr 1.8fr;
+      align-items: flex-end;
+      padding-bottom: 64px;
+    }
+    .proj-hero-left { justify-content: flex-end; }
+    .proj-hero-title {
+      font-size: clamp(2.8rem, 6.5vw, 9rem);
+      letter-spacing: -0.02em;
+    }
+
+    /* ─── Page padding helper ────────────────────────────────── */
+    .sr-padded {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding-left:  clamp(16px, 4vw, 60px);
+      padding-right: clamp(16px, 4vw, 60px);
+    }
+
+    /* ─── Shared credit row ──────────────────────────────────── */
+    .cr-row {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+      gap: 4px;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .cr-row:last-child { border-bottom: none; }
+    .cr-role {
+      font-size: 0.58rem;
+      font-weight: 700;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .cr-name {
+      font-size: clamp(1.6rem, 3.2vw, 3rem);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: rgba(255,255,255,0.92);
+      line-height: 1;
+    }
+    .cr-handles {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 4px 10px;
+      margin-top: 4px;
+    }
+    .cr-ig {
+      font-size: 0.6rem;
+      color: rgba(255,255,255,0.28);
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .cr-ig:hover { color: rgba(255,255,255,0.7); }
+
+    /* ─── TRAILER SECTION ────────────────────────────────────── */
+    .trailer-section { padding: 72px 0 0; }
+
+    /* Row 1: embed 4:3 left + credits right */
+    .trailer-row-1 {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 48px;
+      align-items: stretch;
+    }
+    @media (max-width: 900px) { .trailer-row-1 { grid-template-columns: 1fr; gap: 32px; align-items: start; } }
+
+    .embed-4x3 {
+      position: relative;
+      width: 100%;
+      padding-bottom: 75%; /* 4:3 */
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+      background: #000;
+    }
+    .embed-4x3 iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: none; }
+
+    .trailer-creds {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: stretch;
+      text-align: right;
+      padding-top: 4px;
+    }
+    .trailer-creds-label {
+      font-size: clamp(1rem, 1.6vw, 1.35rem);
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-align: right;
+      margin-bottom: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    /* Row 2: square video left + info text right */
+    .trailer-row-2 {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 48px;
+      align-items: stretch;
+      padding-top: 40px;
+      padding-bottom: 60px;
+    }
+    @media (max-width: 900px) { .trailer-row-2 { align-items: start; } }
+    @media (max-width: 900px) { .trailer-row-2 { grid-template-columns: 1fr; gap: 32px; } }
+
+    .embed-4x3-sm {
+      position: relative;
+      width: 100%;
+      padding-bottom: 75%;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #000;
+    }
+    .embed-4x3-sm video {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;
+    }
+
+    /* ─── SPOTIFY + ESTRENO ──────────────────────────────────── */
+    .spotify-estreno {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+      padding: 60px 0;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+    @media (max-width: 700px) { .spotify-estreno { grid-template-columns: 1fr; gap: 32px; } }
+    .spotify-estreno iframe { border-radius: 12px; border: none; }
+
+    .estreno-block { display: flex; flex-direction: column; gap: 8px; }
+    .estreno-eyebrow {
+      font-size: 0.58rem; font-weight: 700;
+      letter-spacing: 0.38em; text-transform: uppercase;
+      color: var(--accent);
+    }
+    .estreno-fecha {
+      font-size: clamp(2.4rem, 5vw, 5rem);
+      font-weight: 900; letter-spacing: -0.01em; line-height: 1;
+    }
+    .estreno-lugar {
+      font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: rgba(255,255,255,0.3);
+    }
+
+    /* ─── ISLANDS ────────────────────────────────────────────── */
+    .island { padding: 0; }
+
+    /* Video contrast match — videos source files render flat vs the WEBP photos,
+       this small bump in contrast/saturation/brightness brings them visually closer
+       without touching the source MP4s. Scoped to project-body videos only so the
+       hero iframe (YouTube) and the 4:3 trailer iframe are untouched. */
+    .proj-body .fv video,
+    .proj-body .bv video,
+    .proj-body .ai-video video,
+    .proj-body .gpair video,
+    .proj-body .embed-4x3-sm video {
+      filter: contrast(1.08) saturate(1.12) brightness(0.98);
+    }
+
+    /* full-width video (sr-padded sets side margins) */
+    .fv {
+      width: 100%; overflow: hidden; background: #000; border-radius: 3px;
+    }
+    .fv video { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+
+    /* banner strip */
+    .bv { width: 100%; overflow: hidden; background: #000; border-radius: 3px; }
+    .bv video { width: 100%; display: block; aspect-ratio: 1920/350; object-fit: cover; }
+
+    /* ─── Artist intro ───────────────────────────────────────── */
+    .artist-intro {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 48px;
+      align-items: center;
+      padding: 24px 0 0;
+    }
+    .artist-intro > * { min-width: 0; }
+    .artist-intro.reversed { grid-template-columns: 1fr 2fr; }
+    /* Default (video LEFT, text RIGHT): text right-aligned so it hugs sr-padded.right */
+    .artist-intro .ai-text { text-align: right; align-items: flex-end; }
+    /* Reversed (text LEFT, video RIGHT): text left-aligned, hugs sr-padded.left */
+    .artist-intro.reversed .ai-text { text-align: left; align-items: flex-start; }
+    /* DOM order: video first, text second. For reversed, reorder so text appears left. */
+    .artist-intro.reversed .ai-video { order: 2; }
+    .artist-intro.reversed .ai-text  { order: 1; }
+    @media (max-width: 768px) {
+      .artist-intro, .artist-intro.reversed { grid-template-columns: 1fr; gap: 28px; }
+      .artist-intro.reversed .ai-video { order: 0; }
+      .artist-intro.reversed .ai-text  { order: 0; }
+    }
+
+    .ai-video {
+      border-radius: 6px; overflow: hidden; background: #000; aspect-ratio: 16/9;
+    }
+    .ai-video video { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .ai-text { display: flex; flex-direction: column; gap: 10px; }
+    .ai-role {
+      font-size: 0.56rem; font-weight: 700;
+      letter-spacing: 0.36em; text-transform: uppercase;
+      color: var(--accent);
+    }
+    .ai-name {
+      font-size: clamp(3rem, 6vw, 7.5rem);
+      font-weight: 900; letter-spacing: -0.02em;
+      text-transform: uppercase; line-height: 0.92;
+    }
+    .ai-ig {
+      font-size: 0.68rem;
+      color: rgba(255,255,255,0.28);
+      display: inline-flex; align-items: center; gap: 4px;
+      text-decoration: none; transition: color 0.2s; margin-top: 6px;
+    }
+    .ai-ig:hover { color: rgba(255,255,255,0.7); }
+
+    /* ─── Gallery pair (video + video) ──────────────────────── */
+    .gpair {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 8px;
+      margin-bottom: 0;
+      align-items: stretch;
+    }
+    .gpair.reversed { grid-template-columns: 1fr 2fr; }
+    .gpair > div { border-radius: 3px; overflow: hidden; background: #000; }
+    /* The "big" cell defines the row height; the small one stretches to match → no gap */
+    .gpair > div:first-child            { aspect-ratio: 16/9; }
+    .gpair.reversed > div:first-child   { aspect-ratio: auto; }
+    .gpair.reversed > div:last-child    { aspect-ratio: 16/9; }
+    .gpair video, .gpair img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* gallery stack — controls all vertical gaps uniformly */
+    .gallery-stack { display: flex; flex-direction: column; gap: 8px; }
+
+    /* ─── Photo groups ───────────────────────────────────────── */
+    .pg {
+      display: grid;
+      gap: 6px;
+      margin-bottom: 0;
+    }
+    .pg.c3 { grid-template-columns: repeat(3, 1fr); }
+    .pg.c4 { grid-template-columns: repeat(4, 1fr); }
+    .pg > div { aspect-ratio: 16/9; border-radius: 3px; overflow: hidden; background: #111; }
+    .pg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    @media (max-width: 600px) {
+      .pg.c4 { grid-template-columns: repeat(2, 1fr); }
+      .pg.c3 { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* island separator */
+    .isle-sep {
+      height: 1px;
+      background: rgba(255,255,255,0.05);
+      margin: 28px 0;
+    }
+
+    /* ─── SHORTS ─────────────────────────────────────────────── */
+    .shorts-section { padding: 60px 0; border-top: 1px solid rgba(255,255,255,0.05); }
+    .sec-eyebrow {
+      font-size: 0.54rem; font-weight: 700;
+      letter-spacing: 0.4em; text-transform: uppercase;
+      color: rgba(255,255,255,0.16); display: block; margin-bottom: 20px;
+    }
+    .shorts-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    @media (max-width: 700px) { .shorts-row { grid-template-columns: repeat(2, 1fr); } }
+    .short-embed {
+      position: relative; width: 100%;
+      padding-bottom: 177.78%; /* 9:16 */
+      border-radius: 6px; overflow: hidden; background: #111;
+    }
+    .short-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: none; }
+
+    /* ─── SOCIAL ─────────────────────────────────────────────── */
+    .social-section { padding: 60px 0 20px; border-top: 1px solid rgba(255,255,255,0.05); }
+    .social-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 700px) { .social-grid { grid-template-columns: 1fr; } }
+
+    .social-card {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.07);
+      background: rgba(255,255,255,0.03);
+    }
+    .social-card-embed {
+      position: relative; width: 100%; padding-bottom: 56.25%; background: #000;
+    }
+    .social-card-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: none; }
+    .social-card-info {
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .social-card-name {
+      font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+    }
+    .social-links { display: flex; gap: 8px; flex-wrap: wrap; }
+    .social-link {
+      font-size: 0.62rem;
+      color: rgba(255,255,255,0.35);
+      display: inline-flex; align-items: center; gap: 5px;
+      text-decoration: none;
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 5px 12px; border-radius: 20px;
+      transition: all 0.2s;
+    }
+    .social-link:hover { color: white; border-color: rgba(255,255,255,0.3); background: rgba(255,255,255,0.06); }
+
+  </style>
+</head>
+<body>
+
+  <svg id="sprites">
+    <symbol id="ig" viewBox="0 0 24 24">
+      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+    </symbol>
+    <symbol id="yt" viewBox="0 0 24 17">
+      <path d="M23.495 2.205a3.02 3.02 0 00-2.127-2.136C19.382.001 12 0 12 0S4.618.001 2.632.069A3.02 3.02 0 00.505 2.205C.001 4.185 0 8.104 0 8.104s.001 3.919.505 5.899a3.02 3.02 0 002.127 2.136C4.618 16.207 12 16.208 12 16.208s7.382-.001 9.368-.069a3.02 3.02 0 002.127-2.136C23.999 12.023 24 8.104 24 8.104s-.001-3.919-.505-5.899zM9.598 11.562V4.646l6.262 3.458-6.262 3.458z"/>
+    </symbol>
+  </svg>
+
+  <a href="../index.html#projects" class="proj-back">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    Volver
+  </a>
+
+  <!-- ════════════════════════════════════════════════════════════
+       HERO
+  ════════════════════════════════════════════════════════════ -->
+  <section class="proj-hero">
+    <div class="proj-hero-bg" style="background-image:url('../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/hero.jpg')"></div>
+    <div class="proj-hero-overlay"></div>
+    <div class="proj-hero-content">
+      <div class="proj-hero-left">
+        <span class="proj-hero-tag">Videoclip</span>
+        <h1 class="proj-hero-title">Sin<br>Remedio</h1>
+        <p class="proj-hero-artists">LEGO SKILLZ × FIANRU × DJ DESTROY</p>
+      </div>
+      <div class="proj-hero-right">
+        <div class="proj-hero-video">
+          <iframe
+            src="https://www.youtube.com/embed/be9ztD17p44?autoplay=1&mute=1&loop=1&playlist=be9ztD17p44"
+            title="Sin Remedio — Videoclip"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+    <a href="#content" class="scroll-indicator"><span>Explorar</span><div class="arrow"></div></a>
+  </section>
+
+  <div class="proj-body seamless" id="content">
+
+    <!-- ════════════════════════════════════════════════════════
+         TRAILER + CRÉDITOS
+    ════════════════════════════════════════════════════════ -->
+    <div class="trailer-section">
+      <div class="sr-padded">
+
+        <!-- Fila 1: Trailer 4:3 LEFT — Prod. Audiovisual RIGHT -->
+        <div class="trailer-row-1">
+          <div class="embed-4x3">
+            <iframe
+              src="https://www.youtube.com/embed/L-XZC0TWmx8"
+              title="Sin Remedio — Trailer"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+          </div>
+          <div class="trailer-creds">
+            <p class="trailer-creds-label">High on Helium</p>
+            <div class="cr-row">
+              <span class="cr-role">Dirección & Edición</span>
+              <span class="cr-name">Soto.Raw</span>
+              <div class="cr-handles">
+                <a href="https://instagram.com/soto.raw" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @soto.raw</a>
+              </div>
+            </div>
+            <div class="cr-row">
+              <span class="cr-role">Dirección de Fotografía</span>
+              <span class="cr-name">Guille Sánchez</span>
+              <div class="cr-handles">
+                <a href="https://instagram.com/guillexsanchez" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @guillexsanchez</a>
+              </div>
+            </div>
+            <div class="cr-row">
+              <span class="cr-role">Asistencia de Cámara</span>
+              <span class="cr-name">Killer Lula / Rufu.og / Male Mendoza</span>
+              <div class="cr-handles">
+                <a href="https://instagram.com/killerlula" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @killerlula</a>
+                <a href="https://instagram.com/rufu.og" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @rufu.og</a>
+                <a href="https://instagram.com/_malemendoza" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @_malemendoza</a>
+              </div>
+            </div>
+            <div class="cr-row">
+              <span class="cr-role">Foto Fija</span>
+              <span class="cr-name">Thomas Ochoa / Leechuuga</span>
+              <div class="cr-handles">
+                <a href="https://instagram.com/thomasochoa_" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @thomasochoa_</a>
+                <a href="https://instagram.com/leechuuga" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @leechuuga</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fila 2: Video LEFT — Info técnica RIGHT -->
+        <div class="trailer-row-2">
+          <div class="embed-4x3-sm">
+            <video data-autoplay loop muted playsinline>
+              <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/cuadrado-fragmento-9.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="trailer-creds">
+            <div class="cr-row">
+              <span class="cr-role">Producción Musical</span>
+              <span class="cr-name">DJ Destroy × Nego B</span>
+              <div class="cr-handles">
+                <a href="https://instagram.com/djdestroyarms" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @djdestroyarms</a>
+                <a href="https://instagram.com/negob._" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @negob._</a>
+              </div>
+            </div>
+            <div class="cr-row">
+              <span class="cr-role">Mezcla & Máster</span>
+              <span class="cr-name">El Triángulo Estudio</span>
+              <div class="cr-handles">
+                <a href="https://instagram.com/eltrianguloestudio" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @eltrianguloestudio</a>
+              </div>
+            </div>
+            <div class="cr-row">
+              <span class="cr-role">Elenco</span>
+              <span class="cr-name">Kidmarki / Cba.mtd / Tomas.rlx</span>
+              <div class="cr-handles">
+                <a href="https://instagram.com/kidmarki" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @kidmarki</a>
+                <a href="https://instagram.com/cba.mtd" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @cba.mtd</a>
+                <a href="https://instagram.com/tomas.rlx" target="_blank" class="cr-ig"><svg class="ig-i"><use href="#ig"/></svg> @tomas.rlx</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════
+         SPOTIFY + ESTRENO
+    ════════════════════════════════════════════════════════ -->
+    <div class="sr-padded">
+      <div class="spotify-estreno">
+        <iframe
+          src="https://open.spotify.com/embed/track/67DoFHrv5TErWHPprDJTjU?utm_source=generator&theme=0"
+          width="100%" height="152" loading="lazy"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+        <div class="estreno-block">
+          <span class="estreno-eyebrow">Estreno</span>
+          <p class="estreno-fecha">23 SEP<br>2022</p>
+          <p class="estreno-lugar">Buenos Aires — Argentina</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════
+         ISLA 0 — TÍTULO PRINCIPAL
+    ════════════════════════════════════════════════════════ -->
+    <div class="island">
+      <div class="sr-padded">
+        <div class="fv">
+          <video data-autoplay loop muted playsinline>
+            <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/grande-titulo-principal.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════
+         ISLA 1 — LEGO SKILLZ
+    ════════════════════════════════════════════════════════ -->
+    <div class="island">
+      <div class="sr-padded">
+        <div class="artist-intro">
+          <div class="ai-video">
+            <video data-autoplay loop muted playsinline>
+              <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/cuadrado-fragmento-3-lego.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="ai-text">
+            <span class="ai-role">Letra & Interpretación</span>
+            <p class="ai-name">Lego<br>Skillz</p>
+            <a href="https://instagram.com/legoskillz_" target="_blank" class="ai-ig">
+              <svg class="ig-i"><use href="#ig"/></svg> @legoskillz_
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-stack" style="margin-top:8px">
+        <div class="gpair sr-padded">
+          <div>
+            <video data-autoplay loop muted playsinline>
+              <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/grande-fragmento-6-lego.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div>
+            <video data-autoplay loop muted playsinline>
+              <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/cuadrado-fragmento-4-lego.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+        <div class="pg c3 sr-padded">
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_3.34.1.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_3.51.1.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_3.112.3.webp" alt="" loading="lazy"></div>
+        </div>
+        <div class="pg c4 sr-padded">
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_4.61.1.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_4.113.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_6.3.1.webp"   alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_6.70.1.webp"  alt="" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════
+         ISLA 2 — FIANRU
+    ════════════════════════════════════════════════════════ -->
+    <div class="isle-sep"></div>
+    <div class="island">
+      <div class="sr-padded">
+        <!-- reversed: text LEFT, video RIGHT -->
+        <div class="artist-intro reversed">
+          <div class="ai-video">
+            <video data-autoplay loop muted playsinline>
+              <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/cuadrado-fragmento-5-fianru.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="ai-text">
+            <span class="ai-role">Letra & Interpretación</span>
+            <p class="ai-name">Fianru</p>
+            <a href="https://instagram.com/fianru_" target="_blank" class="ai-ig">
+              <svg class="ig-i"><use href="#ig"/></svg> @fianru_
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-stack" style="margin-top:8px">
+
+        <!-- grande-7-fianru full bleed -->
+        <div class="sr-padded">
+          <div class="fv">
+            <video data-autoplay loop muted playsinline>
+              <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/grande-fragmento-7-fianru.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+
+        <div class="pg c4 sr-padded">
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_5.15.1.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_5.75.2.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_5.102.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_5.109.1.webp" alt="" loading="lazy"></div>
+        </div>
+        <div class="pg c3 sr-padded">
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_7.109.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_7.112.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_7.113.1.webp" alt="" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════
+         ISLA 3 — MIX GENERAL
+    ════════════════════════════════════════════════════════ -->
+    <div class="isle-sep"></div>
+    <div class="island">
+
+      <!-- grande-fragmento-1 full bleed -->
+      <div class="sr-padded">
+        <div class="fv">
+          <video data-autoplay loop muted playsinline>
+            <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/grande-fragmento-1.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+
+      <div class="gallery-stack" style="margin-top:8px">
+
+        <!-- escenas 1 & 2 -->
+        <div class="pg c4 sr-padded">
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_1.82.1.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_1.88.1.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_1.112.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_2.46.1.webp"  alt="" loading="lazy"></div>
+        </div>
+
+        <!-- banner insert -->
+        <div class="sr-padded">
+          <div class="bv">
+            <video data-autoplay loop muted playsinline>
+              <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/banner-insert.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+
+        <!-- escenas 8 & 9 -->
+        <div class="pg c4 sr-padded">
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_8.8.1.webp"   alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_8.17.1.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_9.7.1.webp"   alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_9.12.1.webp"  alt="" loading="lazy"></div>
+        </div>
+
+        <!-- grande-11 + cuadrado-10 -->
+        <div class="gpair sr-padded">
+          <div>
+            <video data-autoplay loop muted playsinline>
+              <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/grande-fragmento-11.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div>
+            <video data-autoplay loop muted playsinline>
+              <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/cuadrado-fragmento-10.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+
+        <!-- escenas 9 cont. & 10 -->
+        <div class="pg c3 sr-padded">
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_9.51.1.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_9.52.1.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_9.59.1.webp"  alt="" loading="lazy"></div>
+        </div>
+        <div class="pg c4 sr-padded">
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_9.62.2.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_10.48.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_10.49.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_10.61.1.webp" alt="" loading="lazy"></div>
+        </div>
+
+        <!-- banner fragmento 13 -->
+        <div class="sr-padded">
+          <div class="bv">
+            <video data-autoplay loop muted playsinline>
+              <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/banner-fragmento-13.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+
+        <!-- escenas 10-16 restantes -->
+        <div class="pg c4 sr-padded">
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_10.64.2.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_11.56.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_11.59.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_11.71.3.webp" alt="" loading="lazy"></div>
+        </div>
+        <div class="pg c4 sr-padded">
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_12.51.2.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_12.61.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_13.4.1.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_13.15.1.webp" alt="" loading="lazy"></div>
+        </div>
+        <div class="pg c3 sr-padded">
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_13.19.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_14.19.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_14.32.2.webp" alt="" loading="lazy"></div>
+        </div>
+        <div class="pg c3 sr-padded">
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_15.14.1.webp" alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_16.3.1.webp"  alt="" loading="lazy"></div>
+          <div><img src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_16.9.1.webp"  alt="" loading="lazy"></div>
+        </div>
+
+      </div><!-- /gallery-stack -->
+
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════
+         ISLA 4 — TÍTULOS
+    ════════════════════════════════════════════════════════ -->
+    <div class="island">
+      <div class="sr-padded">
+        <div class="bv">
+          <video data-autoplay loop muted playsinline>
+            <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/banner-titulo-dj-destroy-nego.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <div class="sr-padded" style="margin-top:4px">
+        <div class="bv">
+          <video data-autoplay loop muted playsinline>
+            <source src="../assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/banner-titulo-directed-by-soto.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════
+         SHORTS
+    ════════════════════════════════════════════════════════ -->
+    <div class="shorts-section">
+      <div class="sr-padded">
+        <span class="sec-eyebrow">Shorts</span>
+        <div class="shorts-row">
+          <div class="short-embed">
+            <iframe src="https://www.youtube.com/embed/rp2cxTZlVPU" title="Short" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="short-embed">
+            <iframe src="https://www.youtube.com/embed/acmRncyeRDc" title="Short" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="short-embed">
+            <iframe src="https://www.youtube.com/embed/iMn6ISUlOJQ" title="Short" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="short-embed">
+            <iframe src="https://www.youtube.com/embed/cjjrv1k1Fxg" title="Short" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════
+         SOCIAL
+    ════════════════════════════════════════════════════════ -->
+    <div class="social-section">
+      <div class="sr-padded">
+        <span class="sec-eyebrow">Seguir</span>
+        <div class="social-grid">
+
+          <!-- Lego Skillz -->
+          <div class="social-card">
+            <div class="social-card-embed">
+              <iframe src="https://www.youtube.com/embed/be9ztD17p44" title="Sin Remedio — Lego Skillz" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="social-card-info">
+              <span class="social-card-name">Lego Skillz</span>
+              <div class="social-links">
+                <a href="https://www.youtube.com/watch?v=be9ztD17p44" target="_blank" class="social-link">
+                  <svg class="yt-i"><use href="#yt"/></svg> YouTube
+                </a>
+                <a href="https://instagram.com/legoskillz_" target="_blank" class="social-link">
+                  <svg class="ig-i"><use href="#ig"/></svg> Instagram
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- High on Helium -->
+          <div class="social-card">
+            <div class="social-card-embed">
+              <iframe src="https://www.youtube.com/embed/L-XZC0TWmx8" title="High on Helium — Sin Remedio Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="social-card-info">
+              <span class="social-card-name">High on Helium</span>
+              <div class="social-links">
+                <a href="https://www.youtube.com/@highonhelium_av" target="_blank" class="social-link">
+                  <svg class="yt-i"><use href="#yt"/></svg> YouTube
+                </a>
+                <a href="https://instagram.com/highonhelium.av" target="_blank" class="social-link">
+                  <svg class="ig-i"><use href="#ig"/></svg> Instagram
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /proj-body -->
+
+  <footer class="footer">
+    <div class="footer-content">
+      <a href="../index.html" class="footer-logo"><img src="../assets/logo/logo-text.png" alt="High on Helium"></a>
+      <span class="footer-text">© 2026 HIGH ON HELIUM AUDIOVISUAL</span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/project-v2.js"></script>
+
+</body>
+</html>

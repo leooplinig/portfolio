@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>High on Helium</title>
+  <meta name="description" content="Proyecto audiovisual producido por High on Helium. Filmación, edición y color grading en Córdoba.">
+  <link rel="icon" href="../assets/logo/logo-square.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/project-v2.css">
+</head>
+<body>
+
+  <!-- IG icon sprite -->
+  <svg id="ig-tpl" style="display:none">
+    <symbol id="ig" viewBox="0 0 24 24">
+      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+    </symbol>
+  </svg>
+
+  <a href="../index.html#projects" class="proj-back">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    Volver
+  </a>
+
+  <div id="root"></div>
+
+  <script src="../js/projects.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/project-v2.js"></script>
+  <script>
+  (function () {
+
+    /* ── Helpers ──────────────────────────────────────── */
+    const $ = s => document.querySelector(s);
+    const ytEmbed = (id, title, autoplay) =>
+      `<iframe src="https://www.youtube.com/embed/${id}${autoplay ? `?autoplay=1&mute=1&loop=1&playlist=${id}` : ''}"
+        title="${title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen></iframe>`;
+
+    const igSvg = `<svg class="ig-i"><use href="#ig"/></svg>`;
+
+    function buildCredits(creditos) {
+      return creditos.map(c => {
+        const links = c.ig.map(handle =>
+          `<a href="https://instagram.com/${handle}" target="_blank">${igSvg} @${handle}</a>`
+        ).join('');
+        return `<div class="cs-entry">
+          <span class="cs-role">${c.rol}</span>
+          <span class="cs-name" data-scramble>${c.nombre}</span>
+          ${c.ig.length ? `<div class="cs-links">${links}</div>` : ''}
+        </div>`;
+      }).join('');
+    }
+
+    /* ── Media renderer ──────────────────────────────── */
+    const localSrc = src => src.startsWith('http') ? src : `../${src}`;
+
+    function renderMedia(p) {
+      const items = (p.clips && p.clips.length) ? p.clips : p.mediaLegacy;
+      if (!items || !items.length) return '';
+
+      let html = '';
+      let i = 0;
+      while (i < items.length) {
+        const item = items[i];
+        const fmt = item.formato;
+        const isVideo = item.src && item.src.endsWith('.mp4');
+        const mediaEl = isVideo
+          ? `<video data-autoplay loop muted playsinline><source src="../${item.src}" type="video/mp4"></video>`
+          : `<img src="${localSrc(item.src)}" alt="" loading="lazy">`;
+
+        if (fmt === 'banner') {
+          html += `<div class="clip-banner">${mediaEl}</div>`;
+          i++;
+        } else if (fmt === 'grande' && i + 1 < items.length && items[i + 1].formato === 'cuadrado') {
+          const nextItem = items[i + 1];
+          const nextIsVideo = nextItem.src && nextItem.src.endsWith('.mp4');
+          const nextMediaEl = nextIsVideo
+            ? `<video data-autoplay loop muted playsinline><source src="../${nextItem.src}" type="video/mp4"></video>`
+            : `<img src="${localSrc(nextItem.src)}" alt="" loading="lazy">`;
+          html += `<div class="clip-pair">
+            <div class="clip-grande">${mediaEl}</div>
+            <div class="clip-cuadrado">${nextMediaEl}</div>
+          </div>`;
+          i += 2;
+        } else if (fmt === 'cuadrado') {
+          // orphan cuadrado — render as grande
+          html += `<div class="clip-pair"><div class="clip-grande">${mediaEl}</div></div>`;
+          i++;
+        } else if (fmt === 'wide') {
+          html += `<div class="seamless-block"><img src="${localSrc(item.src)}" alt="" loading="lazy"></div>`;
+          i++;
+        } else {
+          i++;
+        }
+      }
+      return html;
+    }
+
+    /* ── Extra embeds ───────────────────────────────── */
+    function renderExtras(extras) {
+      if (!extras || !extras.length) return '';
+      const cols = extras.length === 1 ? 1 : extras.length === 2 ? 2 : extras.length <= 4 ? 2 : 3;
+      const items = extras.map(id =>
+        `<div class="extra-embed">${ytEmbed(id, '', false)}</div>`
+      ).join('');
+      return `<div class="extra-embeds" style="--cols:${cols}">${items}</div>`;
+    }
+
+    /* ── Cuadrado grid (4 items square) ─────────────── */
+    function renderCuadradoGrid(items) {
+      if (!items || !items.length) return '';
+      const cells = items.map(item => {
+        const isVideo = item.src && item.src.endsWith('.mp4');
+        const mediaEl = isVideo
+          ? `<video data-autoplay loop muted playsinline><source src="../${item.src}" type="video/mp4"></video>`
+          : `<img src="${localSrc(item.src)}" alt="" loading="lazy">`;
+        return `<div class="clip-cuadrado" style="aspect-ratio:1">${mediaEl}</div>`;
+      }).join('');
+      const cols = items.length <= 2 ? 2 : items.length <= 4 ? 2 : 3;
+      return `<div class="extra-embeds" style="--cols:${cols};padding-top:0">${cells}</div>`;
+    }
+
+    /* ── Main render ────────────────────────────────── */
+    const id = new URLSearchParams(window.location.search).get('id');
+    const p = (typeof HoH_PROJECTS !== 'undefined') && HoH_PROJECTS.find(x => x.id === id);
+
+    if (!p) {
+      document.getElementById('root').innerHTML = `
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:80vh;gap:16px">
+          <p style="font-size:1.2rem;opacity:0.5">Proyecto no encontrado.</p>
+          <a href="../index.html" style="color:var(--accent)">← Volver al inicio</a>
+        </div>`;
+      return;
+    }
+
+    /* ── Document meta ──────────────────────────────── */
+    const artistNames = p.creditos
+      .filter(c => c.rol !== 'Prod. Audiovisual' && c.rol !== 'Dirección General' && c.rol !== 'Filmación & Edición' && c.rol !== 'Grabación, Mezcla & Máster')
+      .map(c => c.nombre).join(' & ') || p.creditos[0].nombre;
+    document.title = `${p.titulo} — ${artistNames} | High on Helium`;
+    $('meta[name="description"]').setAttribute('content',
+      `${p.titulo} de ${artistNames}. Producido por High on Helium. Filmación, edición y color grading en ${p.locacion}.`);
+
+    /* ── Hero video source ──────────────────────────── */
+    const heroId = p.yt.hero || p.yt.principal;
+    const heroRight = heroId
+      ? `<div class="proj-hero-right">
+          <div class="proj-hero-video">
+            ${ytEmbed(heroId, p.titulo, true)}
+          </div>
+        </div>`
+      : '';
+
+    const heroContentClass = heroId ? '' : ' solo';
+
+    /* ── Principal embed ────────────────────────────── */
+    let principalSection = '';
+    if (p.yt.principal) {
+      principalSection = `
+        <div class="proj-principal">
+          <div class="proj-principal-embed">
+            ${ytEmbed(p.yt.principal, p.titulo, false)}
+          </div>
+        </div>`;
+    }
+
+    /* ── Top grid: teaser + credits ─────────────────── */
+    const hasTeaser = !!(p.yt.teaser || p.localTeaser);
+    const localTeaserMime = p.localTeaser && p.localTeaser.toLowerCase().endsWith('.mov')
+      ? 'video/quicktime' : 'video/mp4';
+    const teaserEmbed = p.yt.teaser
+      ? `<div class="proj-principal-embed" style="border-radius:6px;box-shadow:0 20px 60px rgba(0,0,0,0.6)">
+            ${ytEmbed(p.yt.teaser, `${p.titulo} — Teaser`, false)}
+          </div>`
+      : p.localTeaser
+        ? `<div class="proj-principal-embed" style="border-radius:6px;box-shadow:0 20px 60px rgba(0,0,0,0.6)">
+              <video data-autoplay loop muted playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+                <source src="../${p.localTeaser}" type="${localTeaserMime}">
+              </video>
+            </div>`
+        : '';
+
+    const topGridClass = hasTeaser ? 'top-grid' : 'top-grid credits-only';
+
+    const topGrid = `
+      <div class="${topGridClass}">
+        ${teaserEmbed}
+        <div class="credits-side">
+          <p class="credits-side-label">Créditos</p>
+          ${buildCredits(p.creditos)}
+        </div>
+      </div>`;
+
+    /* ── Spotify ────────────────────────────────────── */
+    const spotifySection = p.spotify
+      ? `<div class="spotify-row">
+          <iframe src="https://open.spotify.com/embed/${p.spotify}?utm_source=generator&theme=0"
+            width="100%" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+        </div>`
+      : '';
+
+    /* ── Info row ───────────────────────────────────── */
+    let fechaDisplay = p.año;
+    let eyebrowLabel = 'Año';
+    if (p.fecha) {
+      const [y, m, d] = p.fecha.split('-');
+      const meses = ['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'];
+      fechaDisplay = `${parseInt(d)} ${meses[parseInt(m) - 1]} ${y}`;
+      eyebrowLabel = 'Estreno';
+    }
+    const infoRow = `
+      <div class="info-row">
+        <span class="is-eyebrow">${eyebrowLabel}</span>
+        <p class="is-date">${fechaDisplay}</p>
+        <p class="is-location">High on Helium Audiovisual — ${p.locacion}</p>
+      </div>`;
+
+    /* ── Cuadrado-only media (micro docta vol 4 case) ── */
+    const mediaItems = (p.clips && p.clips.length) ? p.clips : p.mediaLegacy;
+    const allCuadrados = mediaItems && mediaItems.length > 0 && mediaItems.every(m => m.formato === 'cuadrado');
+    const mediaSection = allCuadrados
+      ? renderCuadradoGrid(mediaItems)
+      : renderMedia(p);
+
+    /* ── Extra embeds ───────────────────────────────── */
+    const extrasSection = renderExtras(p.yt.extras);
+
+    /* ── Page type tag ──────────────────────────────── */
+    const tagLabel = p.tipo === 'cypher' ? 'Cypher' : 'Videoclip';
+
+    /* ── Assemble ───────────────────────────────────── */
+    const html = `
+      <section class="proj-hero">
+        <div class="proj-hero-bg" style="background-image:url('../${p.thumbnail}')"></div>
+        <div class="proj-hero-overlay"></div>
+        <div class="proj-hero-content${heroContentClass}">
+          <div class="proj-hero-left">
+            <span class="proj-hero-tag">${tagLabel}</span>
+            <h1 class="proj-hero-title">${p.titulo}</h1>
+            <p class="proj-hero-artists">${artistNames}</p>
+            ${p.unreleased ? '<span class="unreleased-badge">Unreleased</span>' : ''}
+          </div>
+          ${heroRight}
+        </div>
+        <a href="#content" class="scroll-indicator"><span>Explorar</span><div class="arrow"></div></a>
+      </section>
+
+      <div class="proj-body seamless" id="content">
+
+        ${principalSection}
+        ${topGrid}
+        ${spotifySection}
+        ${infoRow}
+        ${mediaSection}
+        ${extrasSection}
+
+        <div class="production-stacked">
+          <div><video data-autoplay loop muted playsinline><source src="../assets/shared/color-grading.mp4" type="video/mp4"></video></div>
+          <div><video data-autoplay loop muted playsinline><source src="../assets/shared/edit.mp4" type="video/mp4"></video></div>
+          <div><video data-autoplay loop muted playsinline><source src="../assets/shared/music-video-production.mp4" type="video/mp4"></video></div>
+        </div>
+
+        <div class="final-branding">
+          <video data-autoplay loop muted playsinline>
+            <source src="../assets/shared/high-on-helium-big.mp4" type="video/mp4">
+          </video>
+        </div>
+
+      </div>
+
+      <footer class="footer">
+        <div class="footer-content">
+          <a href="../index.html" class="footer-logo"><img src="../assets/logo/logo-text.png" alt="High on Helium"></a>
+          <span class="footer-text">© 2026 HIGH ON HELIUM AUDIOVISUAL</span>
+        </div>
+      </footer>`;
+
+    document.getElementById('root').innerHTML = html;
+
+    /* ── Responsive title size based on length ────── */
+    const titleEl = document.querySelector('.proj-hero-title');
+    if (titleEl) {
+      const len = p.titulo.length;
+      if      (len <= 6)  titleEl.style.fontSize = 'clamp(4rem, 12vw, 14rem)';
+      else if (len <= 10) titleEl.style.fontSize = 'clamp(3.5rem, 9vw, 10rem)';
+      else if (len <= 16) titleEl.style.fontSize = 'clamp(2.8rem, 6.5vw, 7.5rem)';
+      else                titleEl.style.fontSize = 'clamp(2rem, 4.5vw, 5rem)';
+    }
+
+    /* ── Re-init animations (DOMContentLoaded already fired) ── */
+
+    // Hero parallax from project-v2.js relies on .proj-hero existing in DOM — re-trigger
+    if (typeof initProjectHero === 'function') initProjectHero();
+
+    // data-autoplay videos
+    const autoObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.play().catch(() => {});
+          autoObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.2 });
+    document.querySelectorAll('video[data-autoplay]').forEach(v => autoObs.observe(v));
+
+    // Scroll-reveal: seamless-block, production-stacked children, final-branding
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), i * 80);
+          revealObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+    document.querySelectorAll('.seamless-block, .production-stacked > div, .final-branding').forEach(el => revealObs.observe(el));
+
+    // Credits slide-in
+    const csObs = new IntersectionObserver(entries => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) { setTimeout(() => e.target.classList.add('visible'), i * 90); csObs.unobserve(e.target); }
+      });
+    }, { threshold: 0.2 });
+    document.querySelectorAll('.cs-entry').forEach(el => csObs.observe(el));
+
+    // Scramble text
+    const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&';
+    function scramble(el) {
+      const final = el.dataset.final || el.textContent.trim();
+      el.dataset.final = final; let frame = 0; const total = 24;
+      const timer = setInterval(() => {
+        el.textContent = Array.from(final).map((c, idx) => {
+          if (c === ' ') return ' ';
+          return frame / total > idx / final.length ? c : CHARS[Math.floor(Math.random() * CHARS.length)];
+        }).join('');
+        if (++frame > total) { clearInterval(timer); el.textContent = final; }
+      }, 38);
+    }
+    const scrObs = new IntersectionObserver(entries => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) { setTimeout(() => scramble(e.target), i * 120); scrObs.unobserve(e.target); }
+      });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('[data-scramble]').forEach(el => scrObs.observe(el));
+
+    // Scroll indicator smooth scroll
+    const indicator = document.querySelector('.scroll-indicator');
+    if (indicator) {
+      indicator.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.getElementById('content');
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    }
+
+    // Hero parallax / blur on scroll
+    const heroBg = document.querySelector('.proj-hero-bg');
+    const heroOverlay = document.querySelector('.proj-hero-overlay');
+    function onScroll() {
+      const scrolled = window.scrollY;
+      const heroH = document.querySelector('.proj-hero')?.offsetHeight || window.innerHeight;
+      const progress = Math.min(scrolled / heroH, 1);
+      if (heroBg) {
+        heroBg.style.filter = `blur(${progress * 8}px)`;
+        heroBg.style.transform = `scale(${1 + progress * 0.05})`;
+      }
+      if (heroOverlay) {
+        heroOverlay.style.background = `rgba(0,0,0,${0.4 + progress * 0.4})`;
+      }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+  })();
+  </script>
+</body>
+</html>

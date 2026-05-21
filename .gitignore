@@ -1,0 +1,14 @@
+# Ignorar la carpeta de archivos pesados originales
+media/
+
+# Ignorar la carpeta de referencias que descargamos de Object & Animal
+reference/
+
+# Ignorar archivos ocultos del sistema operativo (Mac/Linux/Windows)
+.DS_Store
+Thumbs.db
+*.log
+
+# Ignorar otras carpetas temporales o de caché
+.cache/
+.tmp/

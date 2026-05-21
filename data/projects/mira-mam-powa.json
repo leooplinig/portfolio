@@ -1,0 +1,54 @@
+{
+  "id": "mira-mam-powa",
+  "type": "Videoclip",
+  "title": "Mira Mamá",
+  "artist": "POWA",
+  "director": "HIGH ON HELIUM",
+  "year": 2025,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "ElJNUltImoo"
+  },
+  "media": [
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/24fde2220951533.67cbee220bcaa.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/910df8220951533.67cbee220b5b5.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/860968220951533.67cbee220a534.gif"
+    },
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/a5ef6c220951533.67cbee220c63c.gif"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "POWA"
+      ],
+      "handles": [
+        "powa.music"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw",
+        "guillexsanchez"
+      ]
+    }
+  ],
+  "related": []
+}

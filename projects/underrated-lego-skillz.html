@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNDERRATED — Lego Skillz | High on Helium</title>
+  <meta name="description" content="UNDERRATED de Lego Skillz. Videoclip producido por High on Helium. Filmación, edición y color grading en Córdoba.">
+  <link rel="icon" href="../assets/logo/logo-square.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/project-v2.css">
+  <style>
+    .ig-i { width: 11px; height: 11px; fill: currentColor; }
+    #ig-tpl { display: none; }
+
+    .proj-hero-content { grid-template-columns: 1fr 1.6fr; }
+    .proj-hero-title { font-size: clamp(2.8rem, 6vw, 9rem); letter-spacing: -0.03em; }
+
+    .top-grid {
+      display: grid; grid-template-columns: 1.6fr 1fr; gap: 50px;
+      max-width: 1400px; margin: 0 auto;
+      padding: 70px clamp(16px,4vw,60px) 40px; align-items: start;
+    }
+    @media (max-width: 900px) { .top-grid { grid-template-columns: 1fr; gap: 36px; } }
+
+    .main-embed {
+      position: relative; width: 100%; padding-bottom: 56.25%;
+      border-radius: 6px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+    }
+    .main-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: none; }
+
+    .credits-side { display: flex; flex-direction: column; }
+    .credits-side-label {
+      font-size: 0.6rem; font-weight: 700; letter-spacing: 0.32em;
+      text-transform: uppercase; color: rgba(255,255,255,0.25);
+      padding-bottom: 14px; margin-bottom: 4px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .cs-entry {
+      display: flex; flex-direction: column; gap: 2px;
+      padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.05);
+      opacity: 0; transform: translateX(12px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .cs-entry.visible { opacity: 1; transform: translateX(0); }
+    .cs-entry:last-child { border-bottom: none; }
+    .cs-role { font-size: 0.56rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; color: var(--accent); }
+    .cs-name {
+      font-size: clamp(1rem, 1.8vw, 1.55rem); font-weight: 900;
+      text-transform: uppercase; letter-spacing: 0.04em; line-height: 1; margin: 4px 0 6px;
+    }
+    .cs-links { display: flex; flex-direction: row; flex-wrap: wrap; gap: 4px 12px; }
+    .cs-links a {
+      font-size: 0.68rem; color: rgba(255,255,255,0.32);
+      display: inline-flex; align-items: center; gap: 4px;
+      text-decoration: none; transition: color 0.2s;
+    }
+    .cs-links a:hover { color: rgba(255,255,255,0.85); }
+
+    .extra-embeds {
+      max-width: 1400px; margin: 0 auto;
+      padding: 0 clamp(16px,4vw,60px) 60px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+    }
+    @media (max-width: 700px) { .extra-embeds { grid-template-columns: 1fr; } }
+    .extra-embed { position: relative; width: 100%; padding-bottom: 56.25%; border-radius: 6px; overflow: hidden; }
+    .extra-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: none; }
+
+    .info-row {
+      max-width: 1400px; margin: 0 auto;
+      padding: 20px clamp(16px,4vw,60px) 80px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .is-eyebrow { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; color: var(--accent); }
+    .is-date { font-size: clamp(2rem, 4vw, 3.8rem); font-weight: 900; line-height: 1; }
+    .is-location { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: rgba(255,255,255,0.35); }
+  </style>
+</head>
+<body>
+
+  <svg id="ig-tpl">
+    <symbol id="ig" viewBox="0 0 24 24">
+      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+    </symbol>
+  </svg>
+
+  <a href="../index.html#projects" class="proj-back">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    Volver
+  </a>
+
+  <section class="proj-hero">
+    <div class="proj-hero-bg" style="background-image:url('../assets/thumbnails/underrated-lego-skillz.jpg')"></div>
+    <div class="proj-hero-overlay"></div>
+    <div class="proj-hero-content">
+      <div class="proj-hero-left">
+        <span class="proj-hero-tag">Videoclip</span>
+        <h1 class="proj-hero-title">Underrated</h1>
+        <p class="proj-hero-artists">LEGO SKILLZ</p>
+      </div>
+      <div class="proj-hero-right">
+        <div class="proj-hero-video">
+          <iframe src="https://www.youtube.com/embed/_x8Ayz8UE0U?autoplay=1&mute=1&loop=1&playlist=_x8Ayz8UE0U" title="UNDERRATED — Lego Skillz" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+    <a href="#content" class="scroll-indicator"><span>Explorar</span><div class="arrow"></div></a>
+  </section>
+
+  <div class="proj-body seamless" id="content">
+
+    <div class="top-grid">
+      <div class="main-embed">
+        <iframe src="https://www.youtube.com/embed/j0nJTVbqNls" title="UNDERRATED — Teaser" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="credits-side">
+        <p class="credits-side-label">Créditos</p>
+        <div class="cs-entry">
+          <span class="cs-role">Letra & Interpretación</span>
+          <span class="cs-name" data-scramble>LEGO SKILLZ</span>
+          <div class="cs-links">
+            <a href="https://instagram.com/legoskillz_" target="_blank"><svg class="ig-i"><use href="#ig"/></svg> @legoskillz_</a>
+          </div>
+        </div>
+        <div class="cs-entry">
+          <span class="cs-role">Prod. Audiovisual</span>
+          <span class="cs-name" data-scramble>HIGH ON HELIUM</span>
+          <div class="cs-links">
+            <a href="https://instagram.com/highonhelium.av" target="_blank"><svg class="ig-i"><use href="#ig"/></svg> @highonhelium.av</a>
+            <a href="https://instagram.com/soto.raw" target="_blank"><svg class="ig-i"><use href="#ig"/></svg> @soto.raw</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-row">
+      <span class="is-eyebrow">Año</span>
+      <p class="is-date">2023</p>
+      <p class="is-location">High on Helium Audiovisual — Córdoba</p>
+    </div>
+
+    <div class="seamless-block">
+      <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/fe512c179165145.64f54b7e3c015.gif" alt="UNDERRATED — Lego Skillz" loading="lazy">
+    </div>
+
+    <div class="artist-media">
+      <div class="am-side">
+        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/fs/31ed0e179165145.64f54b7e42f61.gif" alt="UNDERRATED — Lego Skillz" loading="lazy">
+      </div>
+      <div class="am-hero">
+        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/229c87179165145.64f54eeaf0c6e.gif" alt="UNDERRATED — Lego Skillz" loading="lazy">
+      </div>
+    </div>
+
+    <div class="extra-embeds">
+      <div class="extra-embed">
+        <iframe src="https://www.youtube.com/embed/hnJ12oKz0dI" title="UNDERRATED" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="extra-embed">
+        <iframe src="https://www.youtube.com/embed/M2VQiZTEmbA" title="UNDERRATED" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="production-stacked">
+      <div><video data-autoplay loop muted playsinline><source src="../assets/shared/color-grading.mp4" type="video/mp4"></video></div>
+      <div><video data-autoplay loop muted playsinline><source src="../assets/shared/edit.mp4" type="video/mp4"></video></div>
+      <div><video data-autoplay loop muted playsinline><source src="../assets/shared/music-video-production.mp4" type="video/mp4"></video></div>
+    </div>
+
+    <div class="final-branding">
+      <video data-autoplay loop muted playsinline>
+        <source src="../assets/shared/high-on-helium-big.mp4" type="video/mp4">
+      </video>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <a href="../index.html" class="footer-logo"><img src="../assets/logo/logo-text.png" alt="High on Helium"></a>
+      <span class="footer-text">© 2026 HIGH ON HELIUM AUDIOVISUAL</span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/project-v2.js"></script>
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&';
+    function scramble(el) {
+      const final = el.dataset.final || el.textContent.trim();
+      el.dataset.final = final; let frame = 0; const total = 24;
+      const id = setInterval(() => {
+        el.textContent = Array.from(final).map((c, i) => {
+          if (c === ' ') return ' ';
+          return frame / total > i / final.length ? c : CHARS[Math.floor(Math.random() * CHARS.length)];
+        }).join('');
+        if (++frame > total) { clearInterval(id); el.textContent = final; }
+      }, 38);
+    }
+    const scrObs = new IntersectionObserver(entries => {
+      entries.forEach((e, i) => { if (e.isIntersecting) { setTimeout(() => scramble(e.target), i * 120); scrObs.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('[data-scramble]').forEach(el => scrObs.observe(el));
+
+    const csObs = new IntersectionObserver(entries => {
+      entries.forEach((e, i) => { if (e.isIntersecting) { setTimeout(() => e.target.classList.add('visible'), i * 90); csObs.unobserve(e.target); } });
+    }, { threshold: 0.2 });
+    document.querySelectorAll('.cs-entry').forEach(el => csObs.observe(el));
+  });
+  </script>
+</body>
+</html>

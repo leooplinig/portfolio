@@ -1,0 +1,45 @@
+{
+  "id": "micro-docta-cypher-vol-1",
+  "type": "Cypher",
+  "title": "Micro Docta Cypher Vol. 1",
+  "artist": "TIEL × BE KA × NATASHA FEI × SIMON",
+  "director": "MICRO DOCTA",
+  "year": 2023,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "KFRGry4e0NA"
+  },
+  "media": [],
+  "credits": [
+    {
+      "role": "Artistas",
+      "names": [
+        "TIEL × BE KA × NATASHA FEI × SIMON"
+      ],
+      "handles": [
+        "beka.wav"
+      ]
+    },
+    {
+      "role": "Dirección General",
+      "names": [
+        "MICRO DOCTA"
+      ],
+      "handles": [
+        "microdocta"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}

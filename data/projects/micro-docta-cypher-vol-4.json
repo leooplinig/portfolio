@@ -1,0 +1,70 @@
+{
+  "id": "micro-docta-cypher-vol-4",
+  "type": "Cypher",
+  "title": "Micro Docta Cypher Vol. 4",
+  "artist": "SIRIO × TOMMY ZAM × N.A43 × BE KA",
+  "director": "MICRO DOCTA",
+  "year": 2025,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": null,
+  "media": [
+    {
+      "type": "fullbleed",
+      "src": "media/Micro%20Docta%20Cypher%20Vol.%204%20(Sirio%2C%20Tommy%20Zam%2C%20N.A43%2C%20Be%20Ka)/frames/cypher_4_spoty_portada_sirio00088277.png"
+    },
+    {
+      "type": "fullbleed",
+      "src": "media/Micro%20Docta%20Cypher%20Vol.%204%20(Sirio%2C%20Tommy%20Zam%2C%20N.A43%2C%20Be%20Ka)/frames/cypher_4_spoty_portada_tommy_zam00090499.png"
+    },
+    {
+      "type": "fullbleed",
+      "src": "media/Micro%20Docta%20Cypher%20Vol.%204%20(Sirio%2C%20Tommy%20Zam%2C%20N.A43%2C%20Be%20Ka)/frames/cypher_4_spoty_portada_n_a34_00092592.png"
+    },
+    {
+      "type": "fullbleed",
+      "src": "media/Micro%20Docta%20Cypher%20Vol.%204%20(Sirio%2C%20Tommy%20Zam%2C%20N.A43%2C%20Be%20Ka)/frames/cypher_4_spoty_portada_be_ka00096228.png"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Artistas",
+      "names": [
+        "SIRIO × TOMMY ZAM"
+      ],
+      "handles": [
+        "sirio.cordoba",
+        "tommyzam"
+      ]
+    },
+    {
+      "role": "Artistas",
+      "names": [
+        "N.A43 × BE KA"
+      ],
+      "handles": [
+        "n.a43istheeye",
+        "beka.wav"
+      ]
+    },
+    {
+      "role": "Dirección General",
+      "names": [
+        "MICRO DOCTA"
+      ],
+      "handles": [
+        "microdocta"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "quien-te-lo-trae-asi-bentz",
+  "type": "Videoclip",
+  "title": "¿Quien Te Lo Trae Asi?",
+  "artist": "BENTZ",
+  "director": "HIGH ON HELIUM",
+  "year": 2023,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": null,
+  "media": [
+    {
+      "type": "banner",
+      "src": "media/Quien%20Te%20Lo%20Trae%20Asi%3F%20-%20Bentz/gifs%20(1)/01title.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "media/Quien%20Te%20Lo%20Trae%20Asi%3F%20-%20Bentz/gifs%20(1)/gif1.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "media/Quien%20Te%20Lo%20Trae%20Asi%3F%20-%20Bentz/gifs%20(1)/gif2.gif"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "BENTZ"
+      ],
+      "handles": [
+        "bentz.rap"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw",
+        "guillexsanchez"
+      ]
+    }
+  ],
+  "related": []
+}

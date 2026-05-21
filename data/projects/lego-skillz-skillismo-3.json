@@ -1,0 +1,50 @@
+{
+  "id": "lego-skillz-skillismo-3",
+  "type": "Videoclip",
+  "title": "Skillismo #3",
+  "artist": "LEGO SKILLZ",
+  "director": "HIGH ON HELIUM",
+  "year": 2024,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "Y0osixOV4JU"
+  },
+  "media": [
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/ff6d3f199975399.665a4f523ca38.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/16a94f199975399.665a57445beba.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/d0648f199975399.665a573ca0549.gif"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "LEGO SKILLZ"
+      ],
+      "handles": [
+        "legoskillz_"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw",
+        "guillexsanchez"
+      ]
+    }
+  ],
+  "related": []
+}

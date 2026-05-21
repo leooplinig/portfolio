@@ -1,0 +1,49 @@
+{
+  "id": "sociedad-kifykify",
+  "type": "Videoclip",
+  "title": "Sociedad",
+  "artist": "KIFYKIFY",
+  "director": "HIGH ON HELIUM",
+  "year": 2023,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "O4gMPcX0E9Q"
+  },
+  "media": [
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/714fd5161826351.64d82aca93269.gif"
+    },
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/5f334f161826351.67ccebf00178d.jpg"
+    },
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/a8d063161826351.64d82f62c9d23.gif"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "KIFYKIFY"
+      ],
+      "handles": [
+        "kifykify"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}

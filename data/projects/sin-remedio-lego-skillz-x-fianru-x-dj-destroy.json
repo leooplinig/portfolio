@@ -1,0 +1,94 @@
+{
+  "id": "sin-remedio-lego-skillz-x-fianru-x-dj-destroy",
+  "type": "Videoclip",
+  "title": "Sin Remedio",
+  "artist": "Lego Skillz × Fianru × DJ Destroy",
+  "director": "Soto.Raw",
+  "year": 2022,
+  "premiere": "2022-09-23",
+  "premiereLocation": "Buenos Aires, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "be9ztD17p44",
+    "title": "Sin Remedio — Videoclip"
+  },
+  "media": [
+    {
+      "type": "fullbleed",
+      "src": "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/grande-titulo-principal.mp4",
+      "kind": "video",
+      "aspect": "16/9"
+    },
+    {
+      "type": "grid",
+      "cols": 3,
+      "items": [
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_3.34.1.webp",
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_3.51.1.webp",
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_3.112.3.webp"
+      ]
+    },
+    {
+      "type": "fullbleed",
+      "src": "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/grande-fragmento-6-lego.mp4",
+      "kind": "video",
+      "aspect": "16/9"
+    },
+    {
+      "type": "grid",
+      "cols": 4,
+      "items": [
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_4.61.1.webp",
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_5.75.2.webp",
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_6.3.1.webp",
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_7.109.1.webp"
+      ]
+    },
+    {
+      "type": "fullbleed",
+      "src": "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/grande-fragmento-7-fianru.mp4",
+      "kind": "video",
+      "aspect": "16/9"
+    },
+    {
+      "type": "banner",
+      "src": "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/banner-insert.mp4",
+      "kind": "video"
+    },
+    {
+      "type": "grid",
+      "cols": 3,
+      "items": [
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_9.51.1.webp",
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_10.48.1.webp",
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_11.56.1.webp"
+      ]
+    },
+    {
+      "type": "fullbleed",
+      "src": "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/grande-fragmento-11.mp4",
+      "kind": "video",
+      "aspect": "16/9"
+    },
+    {
+      "type": "grid",
+      "cols": 4,
+      "items": [
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_13.4.1.webp",
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_14.19.1.webp",
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_15.14.1.webp",
+        "assets/projects/sin-remedio-lego-skillz-x-fianru-x-dj-destroy/fotos/web/sin_remedio_16.3.1.webp"
+      ]
+    }
+  ],
+  "credits": [
+    { "role": "Dirección & Edición",     "names": ["Soto.Raw"],                                         "handles": ["soto.raw"] },
+    { "role": "Dirección de Fotografía",  "names": ["Guille Sánchez"],                                   "handles": ["guillexsanchez"] },
+    { "role": "Asistencia de Cámara",     "names": ["Killer Lula", "Rufu.OG", "Male Mendoza"],           "handles": ["killerlula", "rufu.og", "_malemendoza"] },
+    { "role": "Foto Fija",                "names": ["Thomas Ochoa", "Leechuuga"],                        "handles": ["thomasochoa_", "leechuuga"] },
+    { "role": "Producción Musical",       "names": ["DJ Destroy", "Nego B"],                             "handles": ["djdestroyarms", "negob._"] },
+    { "role": "Mezcla & Máster",          "names": ["El Triángulo Estudio"],                             "handles": ["eltrianguloestudio"] },
+    { "role": "Elenco",                   "names": ["Kidmarki", "Cba.mtd", "Tomas.rlx"],                 "handles": ["kidmarki", "cba.mtd", "tomas.rlx"] }
+  ],
+  "related": ["atraco-be-ka", "magnates-be-ka-skinny-xero", "micro-docta-cypher-vol-2"]
+}

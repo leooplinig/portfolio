@@ -1,0 +1,49 @@
+{
+  "id": "underrated-lego-skillz",
+  "type": "Videoclip",
+  "title": "Underrated",
+  "artist": "LEGO SKILLZ",
+  "director": "HIGH ON HELIUM",
+  "year": 2023,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "_x8Ayz8UE0U"
+  },
+  "media": [
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/fe512c179165145.64f54b7e3c015.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/229c87179165145.64f54eeaf0c6e.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/31ed0e179165145.64f54b7e42f61.gif"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "LEGO SKILLZ"
+      ],
+      "handles": [
+        "legoskillz_"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}

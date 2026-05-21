@@ -1,0 +1,53 @@
+{
+  "id": "multiplique-south-jamael-unreleased",
+  "type": "Videoclip",
+  "title": "Multiplique",
+  "artist": "SOUTH JAMAEL",
+  "director": "HIGH ON HELIUM",
+  "year": 2025,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "HF6V-Thipko"
+  },
+  "media": [
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/66bf23220935465.67cb79ca16cc6.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/451a45220935465.67cb79ca170e7.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/802090220935465.67cb7c7e8fb3c.gif"
+    },
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/8776d7220935465.67cb7c7e8e3f0.jpg"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "SOUTH JAMAEL"
+      ],
+      "handles": [
+        "southjamael"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}

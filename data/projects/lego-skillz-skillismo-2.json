@@ -1,0 +1,46 @@
+{
+  "id": "lego-skillz-skillismo-2",
+  "type": "Videoclip",
+  "title": "Skillismo #2",
+  "artist": "LEGO SKILLZ",
+  "director": "HIGH ON HELIUM",
+  "year": 2024,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "sCcQrgluhKY"
+  },
+  "media": [
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/3bb9fa199977999.665a63c40ae4f.gif"
+    },
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/3c4963199977999.665a63c40a091.gif"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "LEGO SKILLZ"
+      ],
+      "handles": [
+        "legoskillz_"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw",
+        "guillexsanchez"
+      ]
+    }
+  ],
+  "related": []
+}

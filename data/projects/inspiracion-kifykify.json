@@ -1,0 +1,53 @@
+{
+  "id": "inspiracion-kifykify",
+  "type": "Videoclip",
+  "title": "Inspiración",
+  "artist": "KIFYKIFY",
+  "director": "HIGH ON HELIUM",
+  "year": 2023,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "GIEnQzPygb8"
+  },
+  "media": [
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/24773f161826133.64d84b0a645cd.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/8c4e96161826133.64d846ea43a06.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/18f9b2161826133.64d846ea42cc8.png"
+    },
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/8580da161826133.64d846e9d8bb0.png"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "KIFYKIFY"
+      ],
+      "handles": [
+        "kifykify"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}

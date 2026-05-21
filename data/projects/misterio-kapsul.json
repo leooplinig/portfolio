@@ -1,0 +1,49 @@
+{
+  "id": "misterio-kapsul",
+  "type": "Videoclip",
+  "title": "Misterio",
+  "artist": "KAPSUL",
+  "director": "HIGH ON HELIUM",
+  "year": 2023,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "mhUM9JHjPak"
+  },
+  "media": [
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/b995b1177417739.64d5acba19717.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/0fef76177417739.64d5bb455f3bb.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/ade5ea177417739.64d5acba1d38d.gif"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "KAPSUL"
+      ],
+      "handles": [
+        "kapsul.music"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}

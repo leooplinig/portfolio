@@ -1,0 +1,33 @@
+{
+  "id": "escrache-be-ka",
+  "type": "Videoclip",
+  "title": "Escrache",
+  "artist": "BE KA",
+  "director": "HIGH ON HELIUM",
+  "year": 2023,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": null,
+  "media": [],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "BE KA"
+      ],
+      "handles": [
+        "beka.wav"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}

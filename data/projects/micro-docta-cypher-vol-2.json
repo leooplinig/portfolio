@@ -1,0 +1,43 @@
+{
+  "id": "micro-docta-cypher-vol-2",
+  "type": "Cypher",
+  "title": "Micro Docta Cypher Vol. 2",
+  "artist": "LOKURA × STICKY BANGER × LA PRIMA × KEIDI",
+  "director": "MICRO DOCTA",
+  "year": 2023,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "zksuRKnT5VY"
+  },
+  "media": [],
+  "credits": [
+    {
+      "role": "Artistas",
+      "names": [
+        "LOKURA × STICKY BANGER × LA PRIMA × KEIDI"
+      ],
+      "handles": []
+    },
+    {
+      "role": "Dirección General",
+      "names": [
+        "MICRO DOCTA"
+      ],
+      "handles": [
+        "microdocta"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}

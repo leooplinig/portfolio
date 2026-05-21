@@ -1,0 +1,53 @@
+{
+  "id": "micro-docta-cypher-vol-3",
+  "type": "Cypher",
+  "title": "Micro Docta Cypher Vol. 3",
+  "artist": "MICRO DOCTA",
+  "director": "MICRO DOCTA",
+  "year": 2024,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": null,
+  "media": [
+    {
+      "type": "banner",
+      "src": "media/Micro%20Docta%20Cypher%20Vol.%203/gifs/title.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "media/Micro%20Docta%20Cypher%20Vol.%203/portadas/portada_spoty_col.3_3.1.1.jpg"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Dirección General",
+      "names": [
+        "MICRO DOCTA"
+      ],
+      "handles": [
+        "microdocta",
+        "_.eliannna"
+      ]
+    },
+    {
+      "role": "Filmación & Edición",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw",
+        "guillexsanchez"
+      ]
+    },
+    {
+      "role": "Grabación, Mezcla & Máster",
+      "names": [
+        "DEL CHURRO"
+      ],
+      "handles": [
+        "delchurrobeatz"
+      ]
+    }
+  ],
+  "related": []
+}

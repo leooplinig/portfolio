@@ -1,0 +1,38 @@
+{
+  "id": "like-50-notz",
+  "type": "Videoclip",
+  "title": "Like 50",
+  "artist": "NOTZ",
+  "director": "HIGH ON HELIUM",
+  "year": 2023,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": null,
+  "media": [
+    {
+      "type": "banner",
+      "src": "media/Like%2050%20-%20Notz/like%2050%201.gif"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "NOTZ"
+      ],
+      "handles": [
+        "notz.music"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}

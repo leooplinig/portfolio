@@ -1,0 +1,36 @@
+{
+  "id": "porter-notz",
+  "type": "Videoclip",
+  "title": "Porter",
+  "artist": "NOTZ",
+  "director": "HIGH ON HELIUM",
+  "year": 2023,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "VZH99gvXCqw"
+  },
+  "media": [],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "NOTZ"
+      ],
+      "handles": [
+        "notz.music"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}

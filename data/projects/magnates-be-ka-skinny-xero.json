@@ -1,0 +1,58 @@
+{
+  "id": "magnates-be-ka-skinny-xero",
+  "type": "Videoclip",
+  "title": "Magnates",
+  "artist": "BE KA × SKINNY XERO",
+  "director": "HIGH ON HELIUM",
+  "year": 2025,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "ROHvLwINKBY"
+  },
+  "media": [
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/2d0882222667667.67ead7db28dc3.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/a81366222667667.67ead4ea3e042.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/a86ab6222667667.67ead4ea3e89f.gif"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "BE KA"
+      ],
+      "handles": [
+        "beka.wav"
+      ]
+    },
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "SKINNY XERO"
+      ],
+      "handles": [
+        "skinnyxero"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}

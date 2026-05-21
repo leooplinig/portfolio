@@ -1,0 +1,72 @@
+{
+  "id": "atraco-be-ka",
+  "type": "Videoclip",
+  "title": "Atraco",
+  "artist": "BE KA × JOC BEATS",
+  "director": "HIGH ON HELIUM",
+  "year": 2023,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "9W_N8ra5z4g"
+  },
+  "media": [
+    {
+      "type": "banner",
+      "src": "media/Atraco%20-%20Be%20Ka/title.gif"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "BE KA"
+      ],
+      "handles": [
+        "beka.wav"
+      ]
+    },
+    {
+      "role": "Beat",
+      "names": [
+        "JOC BEATS"
+      ],
+      "handles": [
+        "jocbeats_96"
+      ]
+    },
+    {
+      "role": "Mezcla & Máster",
+      "names": [
+        "THE EYE"
+      ],
+      "handles": [
+        "n.a43istheeye",
+        "lameccastudio"
+      ]
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw",
+        "guillexsanchez"
+      ]
+    },
+    {
+      "role": "Elenco",
+      "names": [
+        "STARRING"
+      ],
+      "handles": [
+        "agus.vdg",
+        "manuuu.soto",
+        "rufu.og"
+      ]
+    }
+  ],
+  "related": []
+}

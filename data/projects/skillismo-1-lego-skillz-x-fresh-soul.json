@@ -1,0 +1,56 @@
+{
+  "id": "skillismo-1-lego-skillz-x-fresh-soul",
+  "type": "Videoclip",
+  "title": "Skillismo #1",
+  "artist": "LEGO SKILLZ × FRESH SOUL",
+  "director": "HIGH ON HELIUM",
+  "year": 2023,
+  "premiereLocation": "Córdoba, Argentina",
+  "video": {
+    "platform": "youtube",
+    "id": "gJVJ4OOXroo"
+  },
+  "media": [
+    {
+      "type": "banner",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/0858d8177310289.64d4613422d3e.gif"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/cf1f60177310289.64dbc5b8e7be8.jpg"
+    },
+    {
+      "type": "fullbleed",
+      "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/660b8d177310289.64dbc5b8e6b86.jpg"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "LEGO SKILLZ"
+      ],
+      "handles": [
+        "legoskillz_"
+      ]
+    },
+    {
+      "role": "Letra & Interpretación",
+      "names": [
+        "FRESH SOUL"
+      ],
+      "handles": []
+    },
+    {
+      "role": "Prod. Audiovisual",
+      "names": [
+        "HIGH ON HELIUM"
+      ],
+      "handles": [
+        "highonhelium.av",
+        "soto.raw"
+      ]
+    }
+  ],
+  "related": []
+}
